@@ -1,0 +1,62 @@
+/* Reset Global */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+
+  color: #f1f5f9;
+
+  background:
+    radial-gradient(circle at top left,
+      rgba(225, 245, 1, 0.18),
+      transparent 35rem),
+
+    radial-gradient(circle at bottom right,
+      rgba(47, 54, 38, 0.18),
+      transparent 30rem),
+
+    #0f172a;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+#root {
+  min-height: 100vh;
+}

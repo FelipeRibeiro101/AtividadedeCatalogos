@@ -1,0 +1,102 @@
+[
+    {
+      "id": 1,
+      "titulo": "As Asas",
+      "autor": "Yi Sang",
+      "categoria": "Literatura Coreana",
+      "paginas": 128,
+      "nota": 4.7,
+      "tags": ["coreia", "psicologico", "modernismo"],
+      "descricao": "Romance que explora a alienação, a identidade e a vida urbana."
+    },
+    {
+      "id": 2,
+      "titulo": "Fausto",
+      "autor": "Johann Wolfgang von Goethe",
+      "categoria": "Literatura Alemã",
+      "paginas": 496,
+      "nota": 5.0,
+      "tags": ["classico", "filosofia", "drama"],
+      "descricao": "A história do pacto entre Fausto e Mefistófeles em busca do conhecimento absoluto."
+    },
+    {
+      "id": 3,
+      "titulo": "Dom Quixote",
+      "autor": "Miguel de Cervantes",
+      "categoria": "Literatura Espanhola",
+      "paginas": 863,
+      "nota": 5.0,
+      "tags": ["aventura", "classico", "cavaleiro"],
+      "descricao": "As aventuras do cavaleiro Dom Quixote e de seu fiel escudeiro Sancho Pança."
+    },
+    {
+      "id": 4,
+      "titulo": "O Estrangeiro",
+      "autor": "Albert Camus",
+      "categoria": "Filosofia",
+      "paginas": 123,
+      "nota": 4.9,
+      "tags": ["existencialismo", "absurdo", "franca"],
+      "descricao": "Um romance que aborda o absurdo da existência humana."
+    },
+    {
+      "id": 5,
+      "titulo": "Hell Screen",
+      "autor": "Ryunosuke Akutagawa",
+      "categoria": "Literatura Japonesa",
+      "paginas": 96,
+      "nota": 4.8,
+      "tags": ["terror", "conto", "japao"],
+      "descricao": "Um conto sombrio sobre arte, obsessão e sacrifício."
+    },
+    {
+      "id": 6,
+      "titulo": "Sonho da Câmara Vermelha",
+      "autor": "Cao Xueqin",
+      "categoria": "Literatura Chinesa",
+      "paginas": 1056,
+      "nota": 5.0,
+      "tags": ["china", "classico", "familia"],
+      "descricao": "Um dos maiores clássicos da literatura chinesa, retratando a ascensão e queda de uma família nobre."
+    },
+    {
+      "id": 7,
+      "titulo": "O Morro dos Ventos Uivantes",
+      "autor": "Emily Brontë",
+      "categoria": "Romance",
+      "paginas": 416,
+      "nota": 4.8,
+      "tags": ["amor", "drama", "gotico"],
+      "descricao": "Uma intensa história de amor, vingança e obsessão."
+    },
+    {
+      "id": 8,
+      "titulo": "Moby-Dick",
+      "autor": "Herman Melville",
+      "categoria": "Aventura",
+      "paginas": 720,
+      "nota": 4.9,
+      "tags": ["mar", "baleia", "classico"],
+      "descricao": "A obsessiva caçada do capitão Ahab pela baleia branca Moby Dick."
+    },
+    {
+      "id": 9,
+      "titulo": "Crime e Castigo",
+      "autor": "Fiódor Dostoiévski",
+      "categoria": "Literatura Russa",
+      "paginas": 592,
+      "nota": 5.0,
+      "tags": ["russia", "psicologico", "crime"],
+      "descricao": "Um clássico que acompanha os conflitos morais de Raskólnikov após cometer um assassinato."
+    },
+    {
+      "id": 10,
+      "titulo": "A Divina Comédia",
+      "autor": "Dante Alighieri",
+      "categoria": "Poesia",
+      "paginas": 798,
+      "nota": 5.0,
+      "tags": ["inferno", "paraiso", "epico"],
+      "descricao": "Poema épico que narra a jornada de Dante pelo Inferno, Purgatório e Paraíso."
+    }
+  ]
